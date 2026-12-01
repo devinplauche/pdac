@@ -15,13 +15,13 @@
       "notes": "Multi-stroma co-culture (PSCs, mixed fibroblasts, mesothelial cells + organoids) with scRNA-seq: stromal input required for in-vivo-like inflammatory program activation in PDAC malignant cells; ECM-associated and inflammatory signatures enriched in PDAC organoids relative to pancreatitis. Directly validates the thesis conclusion that CAF monoculture misses drug effects visible in co-culture.",
       "reported_run": "2026-10-01",
       "source": "Nature Cell Biology",
-      "title": "Multi-stromal organoid co-culture modelling reveals epithelial\u2013fibroblast heterogeneity in pancreatic cancer and pancreatitis",
+      "title": "Multi-stromal organoid co-culture modelling reveals epithelial–fibroblast heterogeneity in pancreatic cancer and pancreatitis",
       "url": "https://www.nature.com/articles/s41556-026-02057-w?error=cookies_not_supported&code=4827088e-ebc8-4022-b06c-d4c053cd18dc"
     },
     {
       "date": "2026-09-09",
       "identifier": "actuate-20260909-elraglusib-ras-inhibitors",
-      "notes": "Elraglusib (GSK-3\u03b2 inhibitor) + daraxonrasib synergistic in murine KPC and human PDX-derived PDAC models, including FOLFIRINOX-resistant models. Supports rational-combination angle for resistant-line thesis work.",
+      "notes": "Elraglusib (GSK-3β inhibitor) + daraxonrasib synergistic in murine KPC and human PDX-derived PDAC models, including FOLFIRINOX-resistant models. Supports rational-combination angle for resistant-line thesis work.",
       "reported_run": "2026-10-01",
       "source": "Actuate Therapeutics (GlobeNewswire)",
       "title": "Actuate announces preclinical synergy of elraglusib with zoldonrasib (RMC-9805) and daraxonrasib (RMC-6236) in PDAC",
@@ -143,6 +143,78 @@
       "source": "JCI Insight",
       "title": "Sympathetic nerve-fibroblast crosstalk drives nerve injury, fibroblast activation, and matrix remodeling in pancreatic cancer",
       "url": "https://insight.jci.org/articles/view/192814"
+    },
+    {
+      "date": "2026-11-20",
+      "identifier": "rmc-gi102-ena-20261120",
+      "notes": "Updated Phase 1/2 RMC-GI-102 (NCT06445062) first-line daraxonrasib 200mg + gemcitabine/nab-paclitaxel, n=61, presented ENA 2026 (8LBA) Nov 20, 2026; press release Nov 19. Confirmed ORR 60.7%, CR 8.2%, DCR 90.2%, median PFS 12.8 mo, 12-mo OS 76.6% (median f/u 18.3 mo). Supports ongoing Phase 3 RASolute 303. Builds on AACR Apr 2026 data (n=40, ORR 58%).",
+      "reported_run": "2026-12-01",
+      "source": "Revolution Medicines / ENA 2026",
+      "title": "Updated Phase 1/2 data for daraxonrasib plus gemcitabine/nab-paclitaxel in first-line metastatic pancreatic cancer (RMC-GI-102)",
+      "url": "https://www.drugs.com/clinical_trials/revolution-medicines-presents-updated-phase-1-2-data-rasonque-daraxonrasib-plus-chemotherapy-first-22699.html"
+    },
+    {
+      "date": "2026-11-16",
+      "identifier": "ec-approval-daraxonrasib-20261116",
+      "notes": "European Commission approved daraxonrasib (Rasonque) monotherapy for previously treated metastatic PDAC, with or without identified RAS mutation, based on Phase 3 RASolute 302 (OS 13.2 vs 6.7 mo, HR 0.40). Follows FDA approval Aug 26, 2026. Trial results themselves are Apr/May 2026 (ASCO/NEJM) — the November news is the EC approval.",
+      "reported_run": "2026-12-01",
+      "source": "Revolution Medicines / Cancer Network",
+      "title": "European Commission approves daraxonrasib for previously treated metastatic pancreatic cancer",
+      "url": "https://www.cancernetwork.com/view/ec-approves-daraxonrasib-for-previously-treated-metastatic-pancreatic-cancer"
+    },
+    {
+      "date": "2026-11-24",
+      "identifier": "doi:10.3390/ijms272310616",
+      "notes": "Review of GRP78/BiP-targeted agents: intracellular inhibitors (HA15, YUM70, EGCG, AR-12) disrupt GRP78-dependent proteostasis and promote ER stress/apoptosis and treatment sensitivity; cell-surface GRP78 targeting peptides/antibodies/radionuclide conjugates for imaging and radiotherapy. GRP78 is the master UPR chaperone holding PERK/IRE1a/ATF6 inactive — directly thesis-relevant target landscape.",
+      "reported_run": "2026-12-01",
+      "source": "International Journal of Molecular Sciences",
+      "title": "GRP78-Targeted Agents for Cancer Radiotheranostics: Imaging, Therapy and Radiosensitization",
+      "url": "https://www.mdpi.com/1422-0067/27/23/10616"
+    },
+    {
+      "date": "2026-11-27",
+      "identifier": "doi:10.1021/acsami.6c10058",
+      "notes": "3D-bioprinted agarose microwell co-culture spheroids (MRC-5 fibroblasts + A549/HepG2/PANC-1): CAF-like activation (a-SMA, TGF-b) in all models; collagen I/IV ECM remodeling most pronounced in PANC-1 spheroids, matching PDAC desmoplasia; co-culture reduced gemcitabine efficacy (higher AUC) in all models. Quantitative TME-informed drug-screening platform.",
+      "reported_run": "2026-12-01",
+      "source": "ACS Applied Materials & Interfaces",
+      "title": "Tumor Type-Dependent Cancer-Associated Fibroblast Activation and Extracellular Matrix Remodeling in Three-Dimensional Bioprinted Co-Culture Tumor Spheroid",
+      "url": "https://pubs.acs.org/aamick/article-abstract/doi/10.1021/acsami.6c10058/5477824/Tumor-Type-Dependent-Cancer-Associated-Fibroblast?redirectedFrom=fulltext"
+    },
+    {
+      "date": "2026-11-17",
+      "identifier": "jove-desmoplastic-organoid-20261117",
+      "notes": "Biomimetic 3D tri-culture (PDAC organoids + CAFs + macrophages) in tunable fibrotic matrices: CAF-mediated matrix remodeling drives stiffness and chemoresistance not seen in 2D; TRPV4 signaling contributes to stiffness-associated chemoresistance and its inhibition sensitized organoids to gemcitabine in stiff tri-cultures.",
+      "reported_run": "2026-12-01",
+      "source": "Journal of Visualized Experiments",
+      "title": "A biomimetic desmoplastic pancreatic cancer organoid model reveals macrophage contributions to stiffness-associated chemoresistance",
+      "url": "https://visualize.jove.com/43041878-a-biomimetic-desmoplastic-pancreatic-cancer-organoid-model-reveals-macrophage-contributions-to-stiffness-associated-chemoresistance"
+    },
+    {
+      "date": "2026-11-20",
+      "identifier": "jove-serum-ev-proteomics-20261120",
+      "notes": "Paired pre/post-treatment serum EV proteomics, n=51 PDAC (25 FOLFIRINOX, 20 gemcitabine-based): proteins increasing after treatment were enriched for ECM organization and cell adhesion; FOLFIRINOX showed the stronger coordinated response (32 DE proteins, platelet/coagulation depletion). Baseline ITGB1 and longitudinal platelet-score change prognostic. Longitudinal serum readout of treatment-induced ECM remodeling.",
+      "reported_run": "2026-12-01",
+      "source": "Journal of Visualized Experiments",
+      "title": "Serum extracellular vesicle proteomics reveals treatment-associated biomarkers in pancreatic ductal adenocarcinoma",
+      "url": "https://visualize.jove.com/43060245-serum-extracellular-vesicle-proteomics-reveals-treatment-associated-biomarkers-in-pancreatic-ductal-adenocarcinoma"
+    },
+    {
+      "date": "2026-08-27",
+      "identifier": "doi:10.1158/0008-5472.CAN-26-1181",
+      "notes": "CATCH-UP (online Aug 27, 2026; issue Nov 1, 2026 — missed by Oct/Nov radar runs). McFall lab, Medical College of Wisconsin: daraxonrasib resistance is allele-specific — KRAS G12D resistance via retained G12D-GTP + cyclophilin A loss (CypA is daraxonrasib's required binding partner); KRAS G12R resistance via EGFR/wild-type RAS-GTP, conferring trametinib sensitivity. Case: G12R patient progressed after 10 mo on daraxonrasib, 6th-line trametinib combo gave ~5 mo disease control, 40 mo OS. No acquired RAS-network mutations (WES); SRA PRJNA1459483.",
+      "reported_run": "2026-12-01",
+      "source": "Cancer Research",
+      "title": "Allele-Specific Mechanisms Guide Salvage Therapy to Overcome Daraxonrasib Resistance in Pancreatic Cancer",
+      "url": "https://doi.org/10.1158/0008-5472.CAN-26-1181"
+    },
+    {
+      "date": "2026-01-01",
+      "identifier": "pmid:41197884",
+      "notes": "CATCH-UP (Jan 2026 review — missed by earlier radar runs). Review of ERS-UPR in anticancer drug resistance: PERK-eIF2a-ATF4, IRE1a-XBP1s/RIDD, ATF6-p50 arms and how they drive survival/metastasis/resistance; UPR inhibition (PERK GSK2606414, IRE1a MKC-3946) vs ER-stress exacerbation as resensitization strategies, incl. pancreatic cancer. Direct thesis framing reference.",
+      "reported_run": "2026-12-01",
+      "source": "Critical Reviews in Oncology/Hematology",
+      "title": "The hidden hand of endoplasmic reticulum stress in anticancer drug resistance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41197884/"
     }
   ],
   "maintainer_note": "Seen-list of every item the radar has ever reported (or deliberately seen but not reported). One entry per item: title, identifier, date. Compare against this before reporting.",
