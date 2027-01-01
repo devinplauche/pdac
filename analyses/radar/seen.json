@@ -215,6 +215,78 @@
       "source": "Critical Reviews in Oncology/Hematology",
       "title": "The hidden hand of endoplasmic reticulum stress in anticancer drug resistance",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41197884/"
+    },
+    {
+      "date": "2026-12-28",
+      "identifier": "doi:10.1158/2159-8290.CD-26-0326",
+      "notes": "PKA activation and STK11/LKB1 loss converge via SIK suppression -> CRTC2 promotes ATF4 accumulation independently of canonical ISR, co-regulating stress-protective transcription in mouse/human PDAC models; SIK reactivation caused oxidative damage and suppressed tumor growth in vivo. Key thesis point: ATF4 can be driven without PERK-eIF2a, so p-eIF2a alone may miss ATF4 activity under treatment.",
+      "reported_run": "2027-01-01",
+      "source": "Cancer Discovery",
+      "title": "SIK suppression links PKA activation and STK11 loss in a shared stress-resilience program",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245035/"
+    },
+    {
+      "date": "2026-12-03",
+      "identifier": "GSE310221",
+      "notes": "GEO RNA-seq, 110 human samples, submitted 2026-12-03, companion to SIK/CRTC2-ATF4 Cancer Discovery paper. Direct GEO page returned reCAPTCHA on 2027-01-01; metadata via search index of GEO record.",
+      "reported_run": "2027-01-01",
+      "source": "GEO",
+      "title": "SIK suppression links PKA activation and STK11 loss in a shared stress-resilience program [RNA-Seq]",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310221"
+    },
+    {
+      "date": "2026-12-11",
+      "identifier": "pmid:43172613",
+      "notes": "Matrix stiffness -> integrin b1-actomyosin Piezo1 -> YAP/TEAD4 -> IL-1b polarizes fibroblasts to inflammatory CAF via IL-6, immune evasion; GsMTx4 + anti-PD-1 enhanced activity. ECM stiffness as upstream driver of CAF state, relevant to treatment-induced ECM remodeling.",
+      "reported_run": "2027-01-01",
+      "source": "Cancer Letters",
+      "title": "Piezo1 transduces matrix stiffness to drive fibroblast-mediated immune evasion in pancreatic cancer via IL-1beta signaling",
+      "url": "https://www.lifescience.net/publications/2349976/piezo1-transduces-matrix-stiffness-to-drive-fibrob/"
+    },
+    {
+      "date": "2026-12-11",
+      "identifier": "pmid:43169268",
+      "notes": "Review: CAF heterogeneity as conserved stromal programs; in PDAC myCAF/iCAF/apCAF plus transitional states, converging on mechanical remodeling, immune instruction, metabolic regulation, therapeutic adaptation axes.",
+      "reported_run": "2027-01-01",
+      "source": "Genes & Diseases",
+      "title": "Cancer-associated fibroblast programs across cancers: Functional axes and double-edged roles in pancreatic ductal adenocarcinoma",
+      "url": "https://nutrition-evidence.com/article/578018/cancer-associated-fibroblast-programs-across-cancers-functional-axes-and-double-edged-roles-in-pancreatic-ductal-adenocarcinoma"
+    },
+    {
+      "date": "2026-12-16",
+      "identifier": "doi:10.1038/s41467-026-80387-x",
+      "notes": "AV3 peptide nanoparticles target ITGA5 on both myCAF and iCAF, deliver CHIP E3 ligase activator (via AhR), reprogram both states, reduce dense stroma, improve immune access; +gemcitabine +/- anti-PD-L1 enhanced efficacy in subcutaneous/orthotopic mouse models. Proteostasis/ubiquitin angle on CAF reprogramming under chemo.",
+      "reported_run": "2027-01-01",
+      "source": "Nature Communications",
+      "title": "Stroma-targeted nanomedicine rewires cancer-associated fibroblasts subtypes through CHIP activation in pancreatic ductal adenocarcinoma",
+      "url": "https://doi.org/10.1038/s41467-026-80387-x"
+    },
+    {
+      "date": "2026-12-04",
+      "identifier": "doi:10.64898/2026.05.20.726559",
+      "notes": "Preprint (Dec 2026 version): exogenous morphine and CAF-derived endogenous opioids drive collagen/ECM remodeling via OPRM1; methylnaltrexone reduced desmoplasia/aggressiveness in mice; morphine/ECM signature correlates with poor outcome. Non-obvious ECM driver in treated patients.",
+      "reported_run": "2027-01-01",
+      "source": "bioRxiv/openRxiv preprint",
+      "title": "A targetable opioid/cancer associated fibroblast axis drives extracellular matrix remodeling in pancreatic cancer",
+      "url": "https://reader.openrxivlabs.org/content/10.64898/2026.05.20.726559v2"
+    },
+    {
+      "date": "2026-12-23",
+      "identifier": "doi:10.1016/S1470-2045(26)00558-9",
+      "notes": "ORACLE phase 2 RCT (n=240 resected PDAC, single centre Shanghai): organoid-guided adjuvant choice between gemcitabine/nab-paclitaxel and mFOLFIRINOX improved median DFS 23.5 vs 18.2 mo (HR 0.69), OS HR 0.49 secondary. Treatment-response heterogeneity framing; organoids lack CAF/ECM compartment.",
+      "reported_run": "2027-01-01",
+      "source": "The Lancet Oncology",
+      "title": "Organoid drug sensitivity-guided adjuvant chemotherapy versus physicians' choice adjuvant chemotherapy for pancreatic cancer (ORACLE)",
+      "url": "https://oncologytube.com/folfirinox-oracle-organoid-guided-adjuvant-pancreatic-cancer/"
+    },
+    {
+      "date": "2026-10-26",
+      "identifier": "incyte-incb161734-esmo-20261026",
+      "notes": "CATCH-UP (Oct 2026 ESMO, missed by Nov/Dec runs). INCB161734/zecdarasib KRAS G12D ON/OFF inhibitor 1200mg + mFOLFIRINOX ORR 89% (81% confirmed+pending per release wording), DCR 100%, 6-mo PFS 90% (n=27); +gem/nab-pac ORR 69%, DCR 96% (n=26). Phase 3 DAWN-303 NCT07522073 recruiting, topline 2028.",
+      "reported_run": "2027-01-01",
+      "source": "Incyte (ESMO 2026)",
+      "title": "INCB161734 (KRAS G12D inhibitor) plus chemotherapy in first-line metastatic PDAC",
+      "url": "https://static.newsfilter.io/96a4cb2f36a59a28ffbe71cb9ae70c87.html"
     }
   ],
   "maintainer_note": "Seen-list of every item the radar has ever reported (or deliberately seen but not reported). One entry per item: title, identifier, date. Compare against this before reporting.",
